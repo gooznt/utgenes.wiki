@@ -1,4 +1,4 @@
-Este aporte a la cátedra de Inteligencia Artificial de Ingeniería en Sistemas de Información de la UTN Facultad Regional Buenos Aires tiene como objetivo ayudar a los alumnos de la materia a investigar, comprender e implementar algorítmos genéticos desde un punto de vista puramente académico; tratando de respetar la teoría vista durante el curso y algunas buenas prácticas de desarrollo de software.
+Este aporte a la cátedra de Inteligencia Artificial de Ingeniería en Sistemas de Información de la UTN-FRBA tiene como objetivo ayudar a los alumnos de la materia a investigar, comprender e implementar algoritmos genéticos desde un punto de vista puramente académico; tratando de respetar la teoría vista durante el curso y algunas buenas prácticas de desarrollo de software.
 
 ### ¿Qué?
 El desarrollo de la estructura básica de los algoritmos genéticos como herramienta para poder implementar soluciones a cualquier problema que lo amerite.
