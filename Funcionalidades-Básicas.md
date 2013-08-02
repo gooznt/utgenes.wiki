@@ -1,6 +1,6 @@
 A continuación se enumeran los mecanismos y funciones implementados en la herramienta.
 
-### Según las características del problema
+## Según las características del problema
 
 #### AlgoritmoGenetico
 
