@@ -8,3 +8,6 @@ A modo de colaboración con la cátedra, los alunmos de los cursos futuros o cua
 
 ### ¿Cómo?
 La idea es respetar rigurosamente la teoría vista durante el curso de la materia y definir una implementación sencilla.
+
+#### Orientación a Objetos
+La implementación de esta herramienta busca tomar ventaja de la tecnología de orientación a objetos para simplificar los conceptos utilizados por la técnica de algoritmos genéticos. Algunos ejemplos de esta simplificación pueden verse en la declaración de individuos: cuando en la teoría se establece que los individuos poseen un cromosoma que se implementa como una cadena de bits; utilizando orientación a objetos en la herramienta, esto se implementa tomando como cromosoma al conjunto de atributos del objeto que _es un_ "Individuo"
