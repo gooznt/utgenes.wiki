@@ -1,5 +1,15 @@
 A continuación se enumeran los mecanismos y funciones implementados en la herramienta.
 
+### Según las características del problema
+
+#### AlgoritmoGenetico
+
+#### Configuracion
+##### ConfiguracionDefault
+#### Individuo
+
+## Operadores
+
 ### Generación de la Población Inicial
 Se genera una cantidad de individuos pre establecida en la configuración, en base a valores aleatorios de cada gen o atributo. De acuerdo a las características del problema, es probable que esta función requiera [implementación](https://github.com/gooznt/utgenes/wiki/Implementaci%C3%B3n)
 
@@ -29,13 +39,12 @@ Todos los mecanismos de cruzamiento implementados en la herramienta, toman 2 pad
 
 ##### Simple Punto Fijo
 
-### Mutación
+#### Mutación
 
-#### Mutacion Simple
+##### Mutacion Simple
 
-### Criterios de Paro
-#### Aptitud Minima
-#### Aptitud Minima Promedio
-#### Cantidad de Ciclos
-#### Tiempo Transcurrido (Timeout)
-
+#### Criterios de Paro
+##### Aptitud Minima
+##### Aptitud Minima Promedio
+##### Cantidad de Ciclos
+##### Tiempo Transcurrido (Timeout)
