@@ -4,8 +4,8 @@ A continuación se enumeran los mecanismos y funciones implementados en la herra
 Se genera una cantidad de individuos pre establecida en la configuración, en base a valores aleatorios de cada gen o atributo. De acuerdo a las características del problema, es probable que esta función requiera [implementación](https://github.com/gooznt/utgenes/wiki/Implementaci%C3%B3n)
 
 ### Selección
-#### Ranking
-#### Torneo
+##### Ranking
+##### Torneo
 
 ### Cruzamiento
 Todos los mecanismos de cruzamiento implementados en la herramienta, toman 2 padres y, basados en sus características genéticas, generan 2 hijos.
@@ -16,6 +16,7 @@ Todos los mecanismos de cruzamiento implementados en la herramienta, toman 2 pad
 ##### Binomial al Azar con Complemento
 ##### Binomial con Mascara y Complemento
 ##### Binomial Mascara Doble
+
 #### Punto de Corte
 ##### Multi Punto
 ##### Simple
