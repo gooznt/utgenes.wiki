@@ -45,7 +45,16 @@ Todos los mecanismos de cruzamiento implementados en la herramienta, toman 2 pad
 ##### Mutacion Simple
 
 #### Criterios de Paro
+Al finalizar cada ciclo, se controla que no se cumplan las características definidas previamente por el criterio de paro. Si se cumple, el algoritmo finaliza su ejecución e informa los resultados obtenidos.
+
 ##### Aptitud Minima
+Finaliza si alguno de los individuos supera las condiciones mínimas preestablecidos como "suficientes" para lograr una buena solución.
+
 ##### Aptitud Minima Promedio
+Finaliza si el promedio de los individuos supera las condiciones mínimas preestablecidos como "suficientes" para lograr una buena solución.
+
 ##### Cantidad de Ciclos
+Finaliza al ejecutar la cantidad de ciclos preestablecidos.
+
 ##### Tiempo Transcurrido (Timeout)
+Finaliza al ejecutar durante el tiempo preestablecido.
