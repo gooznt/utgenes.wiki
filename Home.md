@@ -6,6 +6,6 @@ Algoritmos genéticos. Implementación, experimentación y prueba con propósito
 
 [Orientación a Objetos](https://github.com/gooznt/utgenes/wiki/Orientaci%C3%B3n-a-Objetos)
 
+[Funcionalidades Básicas](https://github.com/gooznt/utgenes/wiki/Funcionalidades-B%C3%A1sicas)
+
 [Implementación](https://github.com/gooznt/utgenes/wiki/Implementaci%C3%B3n#individuo)
-
-
