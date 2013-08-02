@@ -1,8 +1,9 @@
 A continuación se enumeran los mecanismos y funciones implementados en la herramienta.
 
-## Según las características del problema
+## Flujo Básico
+### Algoritmo Genetico
 
-#### AlgoritmoGenetico
+## Según las características del problema
 
 #### Configuracion
 ##### ConfiguracionDefault
