@@ -1,7 +1,7 @@
 A continuación se enumeran los mecanismos y funciones implementados en la herramienta.
 
 ### Generación de la Población Inicial
-Se genera una cantidad de individuos pre establecida en la configuración, en base a valores aleatorios de cada gen o atributo. De acuerdo a las características del problema, puede ser que esta función requiera [implementación](https://github.com/gooznt/utgenes/wiki/Implementaci%C3%B3n)
+Se genera una cantidad de individuos pre establecida en la configuración, en base a valores aleatorios de cada gen o atributo. De acuerdo a las características del problema, es probable que esta función requiera [implementación](https://github.com/gooznt/utgenes/wiki/Implementaci%C3%B3n)
 
 ### Selección
 #### Ranking
