@@ -10,16 +10,23 @@ Se genera una cantidad de individuos pre establecida en la configuración, en ba
 ### Cruzamiento
 Todos los mecanismos de cruzamiento implementados en la herramienta, toman 2 padres y, basados en sus características genéticas, generan 2 hijos.
 
+#### Binomial
+
 ##### Binomial al Azar
 - Toma los genes de cada padre
 
 ##### Binomial al Azar con Complemento
+
 ##### Binomial con Mascara y Complemento
+
 ##### Binomial Mascara Doble
 
 #### Punto de Corte
+
 ##### Multi Punto
+
 ##### Simple
+
 ##### Simple Punto Fijo
 
 ### Mutación
@@ -32,6 +39,3 @@ Todos los mecanismos de cruzamiento implementados en la herramienta, toman 2 pad
 #### Cantidad de Ciclos
 #### Tiempo Transcurrido (Timeout)
 
-### Generación de la Población Inicial
-
-### Generación de la Población Inicial
