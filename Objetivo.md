@@ -7,4 +7,4 @@ El desarrollo de la estructura básica de los algoritmos genéticos como herrami
 A modo de colaboración con la cátedra, los alunmos de los cursos futuros o cualquier persona que esté interesada en utilizarla para fines académicos y extender el conocimiento práctico de esta herramienta. Y para focalizar al usuario de esta herramienta en la solución del problema que busca resolver en lugar de hacerlo en la implementación completa de un algoritmo genético.
 
 ### ¿Cómo?
-La idea es respetar rigurosamente la teoría vista durante el curso de la materia y definir una implementación sencilla.
+La idea es respetar rigurosamente la teoría vista durante el curso de la materia y definir una implementación sencilla fácilmente extensible e implementable.
