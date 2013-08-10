@@ -1,6 +1,12 @@
 ### Distintos Tipos de Configuraciones
 Segun el la naturaleza del problema que se quiere resolver, se podrían definir distintas configuraciones para optimizar la obtención de resultados.
 
+#### Individuos con pocas características
+Se necesita definir una probabilidad de mutación muy alta, ya que el cruzamiento suele arrojar hijos muy similares a los padres. Esto genera alta probabilidad de convergencia prematura con lo cuál, es preferible mutar constantemente para lograr variabilidad de individuos.
+
+#### Tamaño de la población
+
+
 ### Pero... esto no es como buscar una solución aplicando fuerza bruta?
 Nnnni... Si bien el algoritmo se basa en probar con valores hasta que te encontrás con uno útil, la idea es que conociendo cuáles serías las características de algo "suficientemente útil" para solucionar tu problema o sabiendo qué es tan bueno como para quedartelo como potencial solución y qué es malo como para descartarlo frente a otros mejores, se lograría una solución aproximada a la ideal de manera mucho mas performante.
 Sacrificamos un poco de exactitud obteniendo algo "suficientemente bueno" por hacerlo fácil y utilizando pocos resursos.
