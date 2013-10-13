@@ -9,3 +9,5 @@ Algoritmos genéticos. Implementación, experimentación y prueba con propósito
 [Funcionalidades Básicas](https://github.com/gooznt/utgenes/wiki/Funcionalidades-B%C3%A1sicas)
 
 [Implementación](https://github.com/gooznt/utgenes/wiki/Implementaci%C3%B3n#individuo)
+
+[Reflexiones y Conclusiones](https://github.com/gooznt/utgenes/wiki/Algunas-Reflexiones-y-Conclusiones)
