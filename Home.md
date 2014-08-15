@@ -2,6 +2,10 @@
 
 Algoritmos genéticos. Implementación, experimentación y prueba con propósitos académicos.
 
+[Primer trabajo presentado en CONAIISI 2013, Cordoba, Argentina](http://sistemas.frba.utn.edu.ar/grupogemis/Trabajos/Otros/CoNaIISI-2013%20-%20UTgeNes.pdf)
+
+[@UTgeNes en twitter](https://twitter.com/UTgeNes)
+
 [Objetivo](https://github.com/gooznt/utgenes/wiki/Objetivo)
 
 [Orientación a Objetos](https://github.com/gooznt/utgenes/wiki/Orientaci%C3%B3n-a-Objetos)
