@@ -15,3 +15,6 @@ Algoritmos genéticos. Implementación, experimentación y prueba con propósito
 [Implementación](https://github.com/gooznt/utgenes/wiki/Implementaci%C3%B3n#individuo)
 
 [Reflexiones y Conclusiones](https://github.com/gooznt/utgenes/wiki/Algunas-Reflexiones-y-Conclusiones)
+
+[Trabajos presentados] (https://github.com/gooznt/utgenes/wiki/trabajos-presentados)
+
